@@ -1,0 +1,15 @@
+D:\programs\github\dotnet-labs\CWvar3\task1\bin\Debug\net10.0\Task1.exe
+D:\programs\github\dotnet-labs\CWvar3\task1\bin\Debug\net10.0\Task1.deps.json
+D:\programs\github\dotnet-labs\CWvar3\task1\bin\Debug\net10.0\Task1.runtimeconfig.json
+D:\programs\github\dotnet-labs\CWvar3\task1\bin\Debug\net10.0\Task1.dll
+D:\programs\github\dotnet-labs\CWvar3\task1\bin\Debug\net10.0\Task1.pdb
+D:\programs\github\dotnet-labs\CWvar3\task1\obj\Debug\net10.0\Task1.GeneratedMSBuildEditorConfig.editorconfig
+D:\programs\github\dotnet-labs\CWvar3\task1\obj\Debug\net10.0\Task1.AssemblyInfoInputs.cache
+D:\programs\github\dotnet-labs\CWvar3\task1\obj\Debug\net10.0\Task1.AssemblyInfo.cs
+D:\programs\github\dotnet-labs\CWvar3\task1\obj\Debug\net10.0\Task1.csproj.CoreCompileInputs.cache
+D:\programs\github\dotnet-labs\CWvar3\task1\obj\Debug\net10.0\Task1.sourcelink.json
+D:\programs\github\dotnet-labs\CWvar3\task1\obj\Debug\net10.0\Task1.dll
+D:\programs\github\dotnet-labs\CWvar3\task1\obj\Debug\net10.0\refint\Task1.dll
+D:\programs\github\dotnet-labs\CWvar3\task1\obj\Debug\net10.0\Task1.pdb
+D:\programs\github\dotnet-labs\CWvar3\task1\obj\Debug\net10.0\Task1.genruntimeconfig.cache
+D:\programs\github\dotnet-labs\CWvar3\task1\obj\Debug\net10.0\ref\Task1.dll
